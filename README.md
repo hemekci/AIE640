@@ -411,7 +411,7 @@ Regular attendance is expected. Notify the instructor in advance for planned abs
 
 ### Academic Integrity
 All work must be original. Proper citation is required for external code and resources.
-AI tools may be used for learning but not for homework completion.
+**AI tools are allowed.** State in each submission how you used them; you are responsible for everything you submit and must be able to explain it. Grades reward your own predictions, your interpretation of your results and your critique of AI-generated code.
 
 ### Accessibility
 Students with disabilities should contact the instructor to discuss accommodations.
