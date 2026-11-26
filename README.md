@@ -56,7 +56,7 @@ The weekly practice exercises in the weekly schedule are ungraded; the four grad
 | `Lab-Notebooks/` | Chapter Jupyter notebooks, graded tasks (Easy / Medium / Hard) and worked solutions |
 | `Notes/` | Chapter reading notes (Markdown + PDF) |
 | `Slides/` | Lecture slide decks (one per chapter) |
-| `Homeworks/` | Graded homework briefs (HW1–HW3 now; HW4 when it opens) |
+| `Homeworks/` | Graded homework briefs (HW1–HW4) |
 
 ## Getting Started
 
@@ -283,7 +283,7 @@ Each chapter folder follows the same pattern:
 - Q&A and technical discussions
 
 **Deliverable:** Final project presentations (Groups 1–4)
-**Due:** HW4 (covers Weeks 9–12) — 24 Dec, 23:59 · Presentation slides (all groups) — 23 Dec, 23:59
+**Due:** [HW4](https://github.com/hemekci/AIE640/tree/main/Homeworks/HW4-adapt-the-model) (covers Weeks 9–12) — 24 Dec, 23:59 · Presentation slides (all groups) — 23 Dec, 23:59
 
 ---
 
