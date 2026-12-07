@@ -329,7 +329,7 @@ research question; an application alone, or a known model applied to a new datas
 
 **Deliverables:**
 - Paper proposal (Week 5)
-- Progress report: draft paper with preliminary results (Week 10)
+- Progress report: draft paper with preliminary results (Week 10; graded together with the final paper)
 - Final presentation (Weeks 13–14)
 - Final paper written as a research paper (finals week)
 - Complete codebase with documentation
@@ -388,6 +388,8 @@ Two pages plus references in a conference template (ACL, NeurIPS, or IEEE), subm
 | Progress report (Week 10) | 15% |
 | Presentation (Weeks 13–14) | 15% |
 | Final paper & code (finals week) | 40% |
+
+The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
 
 **Final paper & code:**
 - **Technical Innovation:** 35%
