@@ -407,9 +407,8 @@ The progress report keeps its 15% weight but is graded together with the final p
 
 **Presentation:**
 - **Technical Content:** 40%
-- **Clarity of Communication:** 30%
+- **Clarity of Communication:** 40%
 - **Demo Quality:** 20%
-- **Q&A Handling:** 10%
 
 ---
 
