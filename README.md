@@ -345,6 +345,7 @@ research question; an application alone, or a known model applied to a new datas
 - **One submission per team.** One member uploads the zip on the portal; the first page of the paper lists every member's name and student number. Every member receives the team's grade. If several members upload, the latest upload from the team is graded.
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
 - **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
+- **Reproducible code:** `code/` must reproduce the main results in the paper. Its README gives the exact setup and run steps (installation to the reported numbers and figures); dependencies are pinned (`requirements.txt` with versions, `uv.lock` or `environment.yml`) and random seeds are fixed. External data or weights: give the download link and where to put them; no hard-coded local paths, no API keys.
 - **Size:** at most 200 MB for the whole zip (video included). Do not include datasets or model weights; give a link and the download/run instructions in the code README.
 - **Video length and size:** 5 minutes at most; the video is expected to be around 100 MB, and the whole zip must stay within 200 MB. Only the first 5 minutes are graded; a video that cannot be opened scores 0 for the presentation part, so check that it plays before uploading.
 
