@@ -282,7 +282,7 @@ Each chapter folder follows the same pattern:
 
 **Due:** [HW4](https://github.com/hemekci/AIE640/tree/main/Homeworks/HW4-adapt-the-model) (covers Weeks 9–12) — 24 Dec, 23:59
 
-**Presentations are recorded, not given in class.** Each group submits a recorded presentation video (max 50 MB) inside its final package; see [Final Package](#final-package) below.
+**Presentations are recorded, not given in class.** Each group submits a recorded presentation video (expected to be around 100 MB) inside its final package; see [Final Package](#final-package) below.
 
 ---
 
@@ -337,7 +337,7 @@ research question; an application alone, or a known model applied to a new datas
 - `paper.pdf`: the final research paper
 - `code/`: the complete codebase with a README and run instructions
 - `slides.pdf`: the presentation slides
-- `presentation.mp4` (or another common video format): the recorded presentation, **5 minutes, at most 50 MB**
+- `presentation.mp4` (or another common video format): the recorded presentation, **5 minutes** (expected to be around 100 MB)
 
 ### Final package rules
 
@@ -346,11 +346,11 @@ research question; an application alone, or a known model applied to a new datas
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
 - **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
 - **Size:** at most 200 MB for the whole zip (video included). Do not include datasets or model weights; give a link and the download/run instructions in the code README.
-- **Video length and size:** 5 minutes at most and at most 50 MB. Only the first 5 minutes are graded; a video that cannot be opened scores 0 for the presentation part, so check that it plays before uploading.
+- **Video length and size:** 5 minutes at most; the video is expected to be around 100 MB, and the whole zip must stay within 200 MB. Only the first 5 minutes are graded; a video that cannot be opened scores 0 for the presentation part, so check that it plays before uploading.
 
 ### Presentation Format
 
-- **Recorded video**, **5 minutes in total** and at most 50 MB (record at 720p or compress if needed); no live presentation in class
+- **Recorded video**, **5 minutes in total**, around 100 MB (record at 720p or compress if needed); no live presentation in class
 - **Content:** Problem statement, methodology, results, demo, challenges, future work
 - **Technical demo:** Include a short screen recording of the working system in the video
 
