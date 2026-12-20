@@ -341,7 +341,7 @@ research question; an application alone, or a known model applied to a new datas
 
 ### Final package rules
 
-- **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **40%**, presentation **15%**, progress report **15%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
+- **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **50%**, presentation **10%**, progress report **10%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
 - **One submission per team.** One member uploads the zip on the portal; the first page of the paper lists every member's name and student number. Every member receives the team's grade. If several members upload, the latest upload from the team is graded.
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
 - **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
@@ -399,20 +399,20 @@ Two pages plus references in a conference template (ACL, NeurIPS, or IEEE), subm
 ### Project & Research Paper (70% of the course grade)
 | Part | Share of the course grade |
 |---|---|
-| Progress report (Week 10) | 15% |
-| Presentation (recorded video, final package) | 15% |
-| Final paper & code (final package, 6 Jan 2027) | 40% |
+| Progress report (Week 10) | 10% |
+| Presentation (recorded video, final package) | 10% |
+| Final paper & code (final package, 6 Jan 2027) | 50% |
 
 These three parts form **one grade for the final package**: the zip is graded once, from its contents, and the progress report is graded together with it (see [Final package rules](#final-package-rules)).
 
-**Final paper & code (40% of the course grade)**, split as:
+**Final paper & code (50% of the course grade)**, split as:
 - **Technical Innovation:** 35%
 - **Implementation Quality:** 30%
 - **Evaluation & Analysis:** 20%
 - **Documentation:** 5%
 - **Venue Readiness:** 10% (name a target venue (conference, workshop, or journal) on the first page and follow its template and page limit; the claimed contribution must be supported by your results, and the paper should be submittable after minor revisions. Submitting is encouraged but not required; whether you submit, and whether the paper is accepted, is not graded.)
 
-**Presentation (15% of the course grade)**, split as:
+**Presentation (10% of the course grade)**, split as:
 - **Technical Content:** 40%
 - **Clarity of Communication:** 40%
 - **Demo Quality:** 20%
