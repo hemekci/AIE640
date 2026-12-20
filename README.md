@@ -332,14 +332,21 @@ research question; an application alone, or a known model applied to a new datas
 
 ### Final Package
 
-**Due: 6 January 2027 (Wednesday), 23:59**, through the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/) (assignment **FINAL**). Submit **one .zip** per group containing:
+**Due: 6 January 2027 (Wednesday), 23:59**, through the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/) (assignment **FINAL**). Submit **one .zip** per team containing:
 
 - `paper.pdf`: the final research paper
 - `code/`: the complete codebase with a README and run instructions
 - `slides.pdf`: the presentation slides
 - `presentation.mp4` (or another common video format): the recorded presentation, **5 minutes, at most 50 MB**
 
-The progress report (15%) is graded together with the final package.
+### Final package rules
+
+- **One .zip, one grade.** The final package receives a single project grade (70% of the course), built from its contents: final paper & code 40, presentation 15, progress report 15 (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
+- **One submission per team.** One member uploads the zip on the portal; the first page of the paper lists every member's name and student number. Every member receives the team's grade. If several members upload, the latest upload from the team is graded.
+- **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
+- **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
+- **Size:** at most 100 MB per zip. Do not include datasets or model weights; give a link and the download/run instructions in the code README.
+- **Video length and size:** 5 minutes at most and at most 50 MB. Only the first 5 minutes are graded; a video that cannot be opened scores 0 for the presentation part, so check that it plays before uploading.
 
 ### Presentation Format
 
@@ -352,7 +359,7 @@ The progress report (15%) is graded together with the final package.
 ## Homework Policy
 
 - **Submission:** One .zip per assignment via the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/)
-- **Late Policy:** 10% per day, up to 3 days; not accepted after that
+- **Late Policy:** 10% per day, up to 3 days; not accepted after that (the same rule applies to the final package)
 - **Collaboration:** Individual work unless specified otherwise
 - **Code Quality:** Emphasis on clean, documented, reproducible code
 
@@ -396,7 +403,7 @@ Two pages plus references in a conference template (ACL, NeurIPS, or IEEE), subm
 | Presentation (recorded video, final package) | 15% |
 | Final paper & code (final package, 6 Jan 2027) | 40% |
 
-The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
+These three parts form **one grade for the final package**: the zip is graded once, from its contents, and the progress report is graded together with it (see [Final package rules](#final-package-rules)).
 
 **Final paper & code:**
 - **Technical Innovation:** 35%
