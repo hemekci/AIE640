@@ -337,13 +337,13 @@ research question; an application alone, or a known model applied to a new datas
 - `paper.pdf`: the final research paper
 - `code/`: the complete codebase with a README and run instructions
 - `slides.pdf`: the presentation slides
-- `presentation.mp4` (or another common video format): the recorded presentation, **at most 50 MB**
+- `presentation.mp4` (or another common video format): the recorded presentation, **5 minutes, at most 50 MB**
 
 The progress report (15%) is graded together with the final package.
 
 ### Presentation Format
 
-- **Recorded video**, at most 15 minutes and at most 50 MB (record at 720p or compress if needed); no live presentation in class
+- **Recorded video**, **5 minutes in total** and at most 50 MB (record at 720p or compress if needed); no live presentation in class
 - **Content:** Problem statement, methodology, results, demo, challenges, future work
 - **Technical demo:** Include a short screen recording of the working system in the video
 
