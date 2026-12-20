@@ -273,11 +273,10 @@ Each chapter folder follows the same pattern:
 
 ---
 
-### Week 13: Project Work Session
+### Week 13: No Class (24 December)
 
-**Topic:** Final project work and Q&A
-**Content:**
-- Project clinic: implementation challenges, evaluation and writing questions
+**No class on Thursday, 24 December 2026.** Use the time to work on your project:
+- Implementation, evaluation and writing
 - Preparing the recorded presentation and the final package
 
 **Due:** [HW4](https://github.com/hemekci/AIE640/tree/main/Homeworks/HW4-adapt-the-model) (covers Weeks 9–12) — 24 Dec, 23:59
