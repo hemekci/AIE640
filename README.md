@@ -38,7 +38,7 @@ By the end of this course, students will be able to:
 |---|---|---|
 | Paper proposal | 10% | 29 Oct (extended from Week 5) |
 | Homework assignments (4 × 5%) | 20% | Weeks 5, 7, 9, 13 (22 Oct, 12 Nov, 26 Nov, 24 Dec) |
-| Project & research paper | 70% | Progress report Week 10 (3 Dec); presentations Weeks 13–14 (slides due 23 Dec); final paper in finals week (date TBA) |
+| Project & research paper | 70% | Progress report Week 10 (3 Dec); **final package** (paper + code + slides + recorded presentation video, one .zip) due **6 Jan 2027, 23:59** |
 
 The weekly practice exercises in the weekly schedule are ungraded; the four graded homework assignments each cover a block of weeks (HW1: Weeks 1–4, HW2: Weeks 5–6, HW3: Weeks 7–8, HW4: Weeks 9–12). All deadlines are 23:59 Turkey time on the date shown. The project is an original research study on transformers, LLMs and their applications, written up as a research paper; see the [project guidelines and proposal rubric](https://github.com/hemekci/AIE640#final-project-guidelines).
 
@@ -273,33 +273,29 @@ Each chapter folder follows the same pattern:
 
 ---
 
-### Week 13: Student Project Presentations I
+### Week 13: Project Work Session
 
-**Topic:** Final Project Presentations – Session 1
+**Topic:** Final project work and Q&A
 **Content:**
-- Student presentations of final projects (Groups 1–4)
-- Peer review and feedback
-- Discussion of implementation challenges
-- Q&A and technical discussions
+- Project clinic: implementation challenges, evaluation and writing questions
+- Preparing the recorded presentation and the final package
 
-**Deliverable:** Final project presentations (Groups 1–4)
-**Due:** [HW4](https://github.com/hemekci/AIE640/tree/main/Homeworks/HW4-adapt-the-model) (covers Weeks 9–12) — 24 Dec, 23:59 · Presentation slides (all groups) — 23 Dec, 23:59
+**Due:** [HW4](https://github.com/hemekci/AIE640/tree/main/Homeworks/HW4-adapt-the-model) (covers Weeks 9–12) — 24 Dec, 23:59
+
+**Presentations are recorded, not given in class.** Each group submits a recorded presentation video (max 50 MB) inside its final package; see [Final Package](#final-package) below.
 
 ---
 
-### Week 14: Student Project Presentations II & Course Wrap-up
+### Week 14: Course Wrap-up
 
-**Topic:** Final Project Presentations – Session 2 & Course Summary
+**Topic:** Course Summary
 **Content:**
-- Student presentations of final projects (Groups 5–8)
 - Course retrospective and key learnings
 - Industry trends and future directions
 - Career paths in LLM development
 
 **Deliverable:**
-- Final project presentations (Groups 5–8)
-- Final paper and code: due in finals week
-- Peer evaluation forms
+- Final package (paper + code + slides + presentation video, one .zip): 6 Jan 2027, 23:59
 
 ---
 
@@ -330,15 +326,26 @@ research question; an application alone, or a known model applied to a new datas
 **Deliverables:**
 - Paper proposal (Week 5)
 - Progress report: draft paper with preliminary results (Week 10; graded together with the final paper)
-- Final presentation (Weeks 13–14)
-- Final paper written as a research paper (finals week)
+- Recorded presentation video (in the final package)
+- Final paper written as a research paper (final package, 6 Jan 2027)
 - Complete codebase with documentation
+
+### Final Package
+
+**Due: 6 January 2027 (Wednesday), 23:59**, through the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/) (assignment **FINAL**). Submit **one .zip** per group containing:
+
+- `paper.pdf`: the final research paper
+- `code/`: the complete codebase with a README and run instructions
+- `slides.pdf`: the presentation slides
+- `presentation.mp4` (or another common video format): the recorded presentation, **at most 50 MB**
+
+The progress report (15%) is graded together with the final package.
 
 ### Presentation Format
 
-- **Duration:** 15 minutes presentation + 5 minutes Q&A
+- **Recorded video**, at most 15 minutes and at most 50 MB (record at 720p or compress if needed); no live presentation in class
 - **Content:** Problem statement, methodology, results, demo, challenges, future work
-- **Technical demo:** Live demonstration of working system
+- **Technical demo:** Include a short screen recording of the working system in the video
 
 ---
 
@@ -386,8 +393,8 @@ Two pages plus references in a conference template (ACL, NeurIPS, or IEEE), subm
 | Part | Weight |
 |---|---|
 | Progress report (Week 10) | 15% |
-| Presentation (Weeks 13–14) | 15% |
-| Final paper & code (finals week) | 40% |
+| Presentation (recorded video, final package) | 15% |
+| Final paper & code (final package, 6 Jan 2027) | 40% |
 
 The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
 
