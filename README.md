@@ -405,6 +405,11 @@ Two pages plus references in a conference template (ACL, NeurIPS, or IEEE), subm
 
 These three parts form **one grade for the final package**: the zip is graded once, from its contents, and the progress report is graded together with it (see [Final package rules](#final-package-rules)).
 
+**Progress report (10% of the course grade)**, split as:
+- **Draft sections written (introduction, related work, method):** 40%
+- **Preliminary results on held-out data or a benchmark:** 40%
+- **Code repository linked and runnable:** 20%
+
 **Final paper & code (50% of the course grade)**, split as:
 - **Technical Innovation:** 35%
 - **Implementation Quality:** 30%
